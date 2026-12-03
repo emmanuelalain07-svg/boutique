@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>URBAN STORE | Boutique en ligne</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS personnel -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= EN-TETE / NAVIGATION ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#accueil">
+                URBAN <span class="text-warning">STORE</span>
+            </a>
+
+            <!-- Bouton menu mobile -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Liens de navigation -->
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#accueil">Accueil</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produits">Produits</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#apropos">À propos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= SECTION ACCUEIL ================= -->
+
+    <section class="hero" id="accueil">
+
+        <div class="container">
+
+            <h2>Exprime ton style.</h2>
+
+            <p>
+                Découvre notre collection de vêtements
+                et accessoires tendance.
+            </p>
+
+            <a href="#produits" class="btn btn-warning fw-bold">
+                Découvrir la collection
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SECTION PRODUITS ================= -->
+
+    <section class="container py-5" id="produits">
+
+        <h2 class="text-center fw-bold mb-2">
+            Nos produits
+        </h2>
+
+        <p class="text-center text-muted mb-5">
+            Découvre nos articles populaires
+        </p>
+
+        <!-- Grille Bootstrap -->
+        <div class="row g-4">
+
+            <!-- PRODUIT 1 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+                        class="card-img-top"
+                        alt="T-shirt classique">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            T-shirt classique
+                        </h5>
+
+                        <p class="card-text">
+                            T-shirt confortable et élégant
+                            pour tous les jours.
+                        </p>
+
+                        <h5 class="text-warning">
+                            5 000 FCFA
+                        </h5>
+
+                        <a href="#contact" class="btn btn-dark w-100">
+                            Acheter maintenant
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUIT 2 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=500"
+                        class="card-img-top"
+                        alt="Jean moderne">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Jean moderne
+                        </h5>
+
+                        <p class="card-text">
+                            Un jean tendance pour compléter
+                            ton style.
+                        </p>
+
+                        <h5 class="text-warning">
+                            12 000 FCFA
+                        </h5>
+
+                        <a href="#contact" class="btn btn-dark w-100">
+                            Acheter maintenant
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUIT 3 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+                        class="card-img-top"
+                        alt="Sneakers sport">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Sneakers sport
+                        </h5>
+
+                        <p class="card-text">
+                            Des chaussures confortables
+                            et modernes.
+                        </p>
+
+                        <h5 class="text-warning">
+                            18 000 FCFA
+                        </h5>
+
+                        <a href="#contact" class="btn btn-dark w-100">
+                            Acheter maintenant
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUIT 4 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+                        class="card-img-top"
+                        alt="Montre élégante">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title">
+                            Montre élégante
+                        </h5>
+
+                        <p class="card-text">
+                            Une montre raffinée
+                            pour toutes les occasions.
+                        </p>
+
+                        <h5 class="text-warning">
+                            15 000 FCFA
+                        </h5>
+
+                        <a href="#contact" class="btn btn-dark w-100">
+                            Acheter maintenant
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SECTION A PROPOS ================= -->
+
+    <section class="about py-5" id="apropos">
+
+        <div class="container text-center">
+
+            <h2 class="fw-bold mb-3">
+                À propos de nous
+            </h2>
+
+            <p class="mx-auto" style="max-width: 650px;">
+
+                URBAN STORE vous propose des articles modernes,
+                de qualité et accessibles pour affirmer votre style.
+
+                Notre objectif est de vous offrir une expérience
+                d'achat simple et agréable.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PIED DE PAGE ================= -->
+
+    <footer class="bg-dark text-white text-center py-4" id="contact">
+
+        <div class="container">
+
+            <h3 class="fw-bold">
+                URBAN <span class="text-warning">STORE</span>
+            </h3>
+
+            <p>
+                Votre style, notre passion.
+            </p>
+
+            <p>
+                Email : contact@urbanstore.com
+            </p>
+
+            <p class="mb-0">
+                &copy; 2026 URBAN STORE - Tous droits réservés.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
